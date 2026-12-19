@@ -704,3 +704,14 @@ body.con-banner .torna-su { display: none; }
 
 .site-footer .azienda-dati { margin-top: 18px; font-size: .85rem; color: var(--sabbia); line-height: 1.6; }
 .spazio-sopra { margin-top: 1.2em; }
+
+/* Prodotto: dati analitici */
+.analisi { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); margin-top: 36px; }
+.analisi-voce { background: #fff8ee; border-top: 2px solid var(--oro); padding: 22px 22px 8px; }
+.analisi-voce h3 { font-size: 1.15rem; margin: 0 0 .8em; color: var(--oliva-scuro); }
+.analisi-voce p { margin: 0 0 .9em; line-height: 1.5; }
+.analisi-voce strong { color: var(--oliva-scuro); white-space: nowrap; }
+.analisi-voce span { font-size: .85rem; color: var(--oliva); }
+.nota-analisi { font-size: .9rem; font-style: italic; color: var(--oliva); margin-top: 18px; }
+@media (min-width: 700px) { .analisi { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .analisi { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
