@@ -98,16 +98,21 @@ include 'partials/header.php';
     <div class="contenitore">
       <p class="occhiello centrato" style="justify-content:center">Acquista</p>
       <div class="selezione">
-        <?= foto('img/pagine/prodotto/bottiglia-olio-duchessa-500ml.webp', 'Bottiglia di Olio della Duchessa, 500 ml', 581, 1600, 'Bottiglia 500 ml') ?>
+        <div class="selezione-foto">
+          <?= foto('img/pagine/prodotto/bottiglia-olio-duchessa-500ml.webp', 'Bottiglia di Olio della Duchessa, 500 ml', 581, 1600, 'Bottiglia 500 ml') ?>
+          <?= foto('img/pagine/prodotto/latta-olio-duchessa-5l.webp', 'Latta di Olio della Duchessa, 5 litri', 871, 1600, 'Latta 5 L') ?>
+        </div>
         <div class="selezione-testo">
           <h2 class="marchio">Olio della Duchessa</h2>
           <p class="sottotitolo">La nostra selezione</p>
           <ul class="presentazione-voci">
             <li>Monocultivar Carolea</li>
             <li>Olio extravergine di oliva</li>
-            <li>Annata 2026/2027 · 500 ml</li>
+            <li>Annata 2026/2027</li>
+            <li>Bottiglia da 500 ml · Latta da 5 litri</li>
             <li>Produzione limitata</li>
           </ul>
+          <p class="selezione-nota">Indicate nel messaggio il formato e la quantità desiderati.</p>
         </div>
       </div>
       <div class="azioni"><a class="bottone bottone-chiaro" href="#scrivici">Scrivici per acquistare</a></div>
