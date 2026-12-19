@@ -1,6 +1,6 @@
 <?php
 $titolo = "L'Azienda";
-$descrizione = "Chi c'è dietro L'Olio della Duchessa: una piccola produzione a Girifalco, seguita direttamente dall'ulivo alla bottiglia.";
+$descrizione = "Chi c'è dietro Olio della Duchessa: una piccola produzione a Girifalco, seguita direttamente dall'ulivo alla bottiglia.";
 $pagina = 'azienda.php';
 include 'partials/header.php';
 ?>
@@ -41,10 +41,14 @@ include 'partials/header.php';
           <h2>La nostra idea</h2>
         </div>
         <div class="capitolo-testo">
-          <p class="testo-grande">Non volevamo semplicemente produrre un olio.</p>
-          <p>Volevamo dare una forma a qualcosa che già esisteva: un patrimonio fatto di ulivi, stagioni, lavoro e memoria.</p>
-          <p>È nata così, da un'intuizione diventata presto un progetto condiviso tra fratelli, l'idea di valorizzare ciò che per tanto tempo era rimasto un patrimonio di famiglia, dando la possibilità anche ad altri di conoscere e apprezzare il frutto di quella terra.</p>
-          <p>Perché ci sono eredità che non si misurano in ciò che si possiede, ma in ciò che si sceglie di tramandare.</p>
+          <p class="testo-grande">Da generazioni, la famiglia Tolone coltiva i propri ulivi e produce olio extravergine di oliva, destinandolo esclusivamente al consumo familiare. Un patrimonio custodito nel tempo, fatto di terra, dedizione e tradizioni tramandate.</p>
+          <p>Olio della Duchessa nasce dall'intuizione di Martina Tolone, medico, che ha scelto di guardare a questo patrimonio di famiglia attraverso una prospettiva nuova.</p>
+          <p>La consapevolezza, maturata attraverso la medicina, del ruolo dei polifenoli e dell'importanza della qualità degli alimenti l'ha portata a voler conoscere il proprio olio oltre il gusto e le caratteristiche organolettiche, approfondendone la composizione attraverso analisi scientifiche.</p>
+          <p>Da questa intuizione, divenuta presto un progetto condiviso tra fratelli, nasce il desiderio di rendere accessibile anche ad altri ciò che fino a quel momento era rimasto un privilegio di famiglia.</p>
+          <p>Non semplicemente un olio extravergine di oliva, ma un alimento di cui conoscere il sapore, l'origine e il valore nutrizionale.</p>
+          <p>Una filosofia che coniuga tradizione olearia e conoscenza scientifica, nella consapevolezza che prendersi cura di ciò che portiamo in tavola rappresenti una scelta quotidiana di benessere, con uno sguardo rivolto alla salute nel tempo e alla longevità.</p>
+          <p>È da questa visione che nasce il nostro concetto di Oilgevity.</p>
+          <p class="frase">The art of living well.</p>
         </div>
       </div>
     </section>
@@ -103,11 +107,15 @@ include 'partials/header.php';
       <div class="capitolo-griglia">
         <div class="capitolo-titolo">
           <p class="occhiello">La dimensione</p>
-          <h2>Una produzione piccola, seguita da vicino</h2>
+          <h2>Una produzione limitata, per scelta.</h2>
         </div>
         <div class="capitolo-testo">
-          <p class="testo-grande">La nostra produzione è contenuta.</p>
-          <p>Dall'ulivo al frantoio.<br>Dal frantoio alla bottiglia.</p>
+          <p class="testo-grande">Abbiamo scelto di produrre poco, per poterci prendere cura di ogni singolo ulivo, conoscerlo e rispettarne i ritmi naturali.</p>
+          <p>Non utilizziamo concimi né trattamenti fitosanitari e non forziamo la produttività delle nostre piante. Lasciamo che siano il sole, il vento e la terra, in una posizione geografica particolarmente favorevole, a creare le condizioni ideali per la maturazione delle nostre olive.</p>
+          <p>La natura ci offre una materia prima preziosa. Il nostro compito è preservarne il valore.</p>
+          <p>Per questo curiamo con estrema attenzione ogni fase del processo produttivo, dalla raccolta all'estrazione, fino alla conservazione, con l'obiettivo di preservare le caratteristiche organolettiche e nutrizionali che la natura ci ha donato.</p>
+          <p class="frase">Non inseguiamo la quantità, ma la qualità.</p>
+          <p class="spazio-sopra">Perché la vera eccellenza nasce anche dalla capacità di rispettare ciò che la natura sa già fare.</p>
         </div>
       </div>
     </section>

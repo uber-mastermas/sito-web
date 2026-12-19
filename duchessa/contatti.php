@@ -1,6 +1,6 @@
 <?php
 $titolo = 'Contatti';
-$descrizione = "Scrivici per informazioni su L'Olio della Duchessa, olio extravergine di Girifalco: annata, disponibilità, formati da 500 ml e 5 litri, acquisto.";
+$descrizione = "Scrivici per informazioni su Olio della Duchessa, olio extravergine di Girifalco: annata, disponibilità, acquisto e collaborazioni.";
 $pagina = 'contatti.php';
 require_once 'partials/funzioni.php';
 
@@ -45,10 +45,9 @@ include 'partials/header.php';
       <li><a href="./">Home</a></li>
       <li aria-current="page">Contatti</li>
     </ol>
-    <p class="occhiello">Contatti</p>
-    <h1>Entriamo in contatto</h1>
-    <p class="testo-grande">Per informazioni sull'olio, disponibilità, formati e acquisto, puoi scriverci.</p>
-    <p>Saremo felici di raccontarti l'annata, la produzione e tutto ciò che c'è dietro una bottiglia de L'Olio della Duchessa.</p>
+    <h1>Contatti</h1>
+    <p class="testo-grande">Per informazioni su Olio della Duchessa, sulle nostre produzioni, sugli acquisti o per opportunità di collaborazione, siamo a vostra disposizione.</p>
+    <p>Saremo lieti di accompagnarvi alla scoperta del nostro olio, della sua origine e della filosofia che ne guida la produzione.</p>
   </div>
 
   <div class="contenitore">
@@ -84,16 +83,13 @@ include 'partials/header.php';
       </section>
 
       <aside class="recapiti">
-        <h2>L'Olio della Duchessa</h2>
+        <h2>Olio della Duchessa</h2>
         <p class="motto"><?= e($SITO['motto']) ?></p>
         <p>Girifalco<br>Calabria · Italia</p>
         <ul>
           <li><?php if ($SITO['email'] !== ''): ?><a href="mailto:<?= e($SITO['email']) ?>"><?= e($SITO['email']) ?></a><?php else: ?>Email: <?= dato('email') ?><?php endif; ?></li>
           <?php if ($SITO['telefono'] !== ''): ?><li><a href="tel:<?= e(preg_replace('/[^0-9+]/', '', $SITO['telefono'])) ?>"><?= e($SITO['telefono']) ?></a></li><?php endif; ?>
         </ul>
-        <div class="recapiti-foto">
-          <?= foto('img/pagine/contatti/olio-bicchieri-degustazione-aperto.webp', "L'olio versato nei bicchieri da degustazione, all'aperto", 1792, 2400, 'Immagine facoltativa') ?>
-        </div>
       </aside>
     </div>
   </div>
@@ -101,16 +97,17 @@ include 'partials/header.php';
   <section class="acquista-blocco" id="acquista">
     <div class="contenitore">
       <p class="occhiello centrato" style="justify-content:center">Acquista</p>
-      <h2>Ordina il tuo olio</h2>
-      <p>Scrivici indicando formato e quantità: ti risponderemo con disponibilità e modalità di acquisto.</p>
-      <div class="formati">
-        <div class="formato">
-          <?= foto('img/pagine/prodotto/bottiglia-olio-duchessa-500ml.webp', 'Bottiglia da 500 ml', 586, 1600, 'Bottiglia 500 ml') ?>
-          <h3>Bottiglia</h3><p>500 ml</p>
-        </div>
-        <div class="formato">
-          <?= foto('img/pagine/prodotto/latta-olio-duchessa-5l-crema.webp', 'Latta da 5 litri', 856, 1600, 'Latta 5 L') ?>
-          <h3>Latta</h3><p>5 litri</p>
+      <div class="selezione">
+        <?= foto('img/pagine/prodotto/bottiglia-olio-duchessa-500ml.webp', 'Bottiglia di Olio della Duchessa, 500 ml', 586, 1600, 'Bottiglia 500 ml') ?>
+        <div class="selezione-testo">
+          <h2 class="marchio">Olio della Duchessa</h2>
+          <p class="sottotitolo">La nostra selezione</p>
+          <ul class="presentazione-voci">
+            <li>Monocultivar Carolea</li>
+            <li>Olio extravergine di oliva</li>
+            <li>Annata 2026/2027 · 500 ml</li>
+            <li>Produzione limitata</li>
+          </ul>
         </div>
       </div>
       <div class="azioni"><a class="bottone bottone-chiaro" href="#scrivici">Scrivici per acquistare</a></div>

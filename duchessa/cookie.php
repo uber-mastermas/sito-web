@@ -1,6 +1,6 @@
 <?php
 $titolo = 'Cookie policy';
-$descrizione = "Come L'Olio della Duchessa usa cookie e strumenti simili: nessun cookie di profilazione o di statistica, solo la memoria tecnica del banner.";
+$descrizione = "Come Olio della Duchessa usa cookie e strumenti simili: nessun cookie di profilazione o di statistica, solo la memoria tecnica del banner.";
 $pagina = 'cookie.php';
 include 'partials/header.php';
 ?>

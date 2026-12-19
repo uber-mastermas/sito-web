@@ -1,6 +1,6 @@
 <?php
 $titolo = 'Privacy';
-$descrizione = "Informativa sul trattamento dei dati personali raccolti tramite il modulo di contatto de L'Olio della Duchessa.";
+$descrizione = "Informativa sul trattamento dei dati personali raccolti tramite il modulo di contatto di Olio della Duchessa.";
 $pagina = 'privacy.php';
 include 'partials/header.php';
 ?>

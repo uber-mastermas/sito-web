@@ -1,6 +1,6 @@
 <?php
 $titolo = 'Il Territorio';
-$descrizione = "Girifalco, sulle colline dell'Istmo di Catanzaro: la terra, il Ducato, la Duchessa e l'origine del nome de L'Olio della Duchessa.";
+$descrizione = "Girifalco, sulle colline dell'Istmo di Catanzaro: la terra, il Ducato, la Duchessa e l'origine del nome di Olio della Duchessa.";
 $pagina = 'territorio.php';
 include 'partials/header.php';
 ?>
@@ -29,8 +29,8 @@ include 'partials/header.php';
         </div>
         <div class="capitolo-testo">
           <p class="testo-grande">L'Olio della Duchessa nasce a Girifalco, in Calabria, sulle colline dell'Istmo di Catanzaro, alle pendici del Monte Covello.</p>
-          <p>È una terra sospesa tra il Mar Tirreno e il Mar Ionio, dove l'olivo appartiene da sempre al paesaggio e alla vita agricola del territorio.</p>
-          <p>Qui l'Italia è più stretta che in ogni altro punto. Nelle giornate limpide, dalle colline di Girifalco lo sguardo raggiunge entrambi i mari.</p>
+          <p>Una terra sospesa tra il Mar Tirreno e il Mar Ionio, dove l'esposizione solare e la ventilazione naturale contribuiscono a creare condizioni favorevoli alla coltivazione dell'olivo.</p>
+          <p>In uno dei punti più stretti della penisola italiana, il paesaggio si apre verso entrambi i mari, regalando al territorio una straordinaria identità geografica e paesaggistica.</p>
           <p class="frase">Due mari, una sola terra.<br>Ed è qui che maturano le nostre olive.</p>
         </div>
       </div>
@@ -63,7 +63,9 @@ include 'partials/header.php';
         </div>
         <div class="capitolo-testo">
           <p class="testo-grande">Prima ancora di diventare un olio, tutto comincia dalla terra.</p>
-          <p>La coltivazione dell'olivo è profondamente legata alla Calabria e la Carolea rappresenta una delle varietà più caratteristiche della regione.</p>
+          <p>Tra il Tirreno e lo Ionio, l'esposizione solare, la ventilazione naturale e le caratteristiche del terreno contribuiscono a creare condizioni favorevoli alla coltivazione dell'olivo.</p>
+          <p>È in questo contesto che cresce la Carolea, una delle cultivar più rappresentative della tradizione olearia calabrese, espressione autentica della biodiversità e dell'identità agricola di questa terra.</p>
+          <p>Abbiamo scelto di custodirne l'identità attraverso un olio extravergine monocultivar, rispettando i ritmi della natura e preservando le peculiarità della materia prima.</p>
         </div>
       </div>
     </section>
@@ -101,7 +103,7 @@ include 'partials/header.php';
           <h2>La Duchessa</h2>
         </div>
         <div class="capitolo-testo">
-          <p>Nel Seicento il feudo fu retto dalla duchessa Virginia Ravaschieri. Il suo matrimonio con la famiglia Caracciolo legò per sempre Girifalco a questo casato. Sono passati secoli, ma alcune storie continuano a vivere nei luoghi e nei loro nomi. Il terreno su cui crescono i nostri ulivi porta ancora oggi un nome che appartiene alla storia di Girifalco: "Orto della Duchessa".</p>
+          <p>Nel Seicento il feudo fu retto dalla duchessa Virginia Ravaschieri. Il suo matrimonio con la famiglia Caracciolo legò per sempre Girifalco a questo casato. Sono passati secoli, ma alcune storie continuano a vivere nei luoghi e nei loro nomi. Il terreno su cui crescono i nostri ulivi porta ancora oggi un nome che appartiene alla storia di Girifalco: <em class="nome-storico">Orto della Duchessa</em>.</p>
           <p>È proprio da questo luogo che nasce <strong>L'Olio della Duchessa</strong>. Un nome che non è soltanto un omaggio alla storia del paese, ma racchiude un legame autentico con la terra da cui tutto ha origine.</p>
         </div>
       </div>
@@ -114,7 +116,9 @@ include 'partials/header.php';
           <h2>Una storia che continua</h2>
         </div>
         <div class="capitolo-testo">
-          <p class="testo-grande">Ogni annata rinnova un legame che attraversa il tempo: quello tra Girifalco, la sua terra e chi continua a coltivarla.</p>
+          <p class="testo-grande">Ogni annata rinnova un legame secolare tra la terra, la sua storia e le generazioni che hanno scelto di custodirla.</p>
+          <p>Olio della Duchessa nasce da questo patrimonio e lo interpreta attraverso una visione contemporanea, in cui tradizione, conoscenza e rispetto della natura si incontrano.</p>
+          <p class="frase">Un'eredità da custodire.<br>Un'eccellenza da condividere.</p>
         </div>
       </div>
     </section>

@@ -1,6 +1,6 @@
 <?php
 $titolo = 'Il Processo';
-$descrizione = "Dalla pianta alla bottiglia: raccolta, molitura, estrazione a freddo, decantazione naturale e imbottigliamento de L'Olio della Duchessa.";
+$descrizione = "Dalla pianta alla bottiglia: raccolta, molitura, estrazione a freddo, decantazione naturale e imbottigliamento di Olio della Duchessa.";
 $pagina = 'processo.php';
 include 'partials/header.php';
 ?>
@@ -12,8 +12,9 @@ include 'partials/header.php';
     </ol>
     <p class="occhiello">Dalla pianta alla bottiglia</p>
     <h1>Il Processo</h1>
-    <p class="testo-grande">Un buon olio non nasce nel momento in cui viene imbottigliato.</p>
-    <p>Nasce molto prima: nella cura dell'ulivo, nell'attesa della maturazione, nella scelta del giorno della raccolta. E continua in ogni gesto che segue.</p>
+    <p class="testo-grande">La qualità di un olio extravergine di oliva si costruisce ben prima della sua estrazione.</p>
+    <p>Nasce dalla cura dell'ulivo, dalla scelta del momento della raccolta e dall'attenzione riservata a ogni successiva fase della lavorazione.</p>
+    <p>Ogni passaggio contribuisce a preservare il valore originario della materia prima.</p>
   </div>
 
   <div class="contenitore">
@@ -27,11 +28,9 @@ include 'partials/header.php';
         <div>
           <span class="passo-numero" aria-hidden="true">01</span>
           <h2>La raccolta</h2>
-          <h3>Il momento giusto</h3>
-          <p>La raccolta avviene nella seconda metà di ottobre.</p>
-          <p>Le olive si raccolgono quando raggiungono la maturazione giusta per esprimere il carattere della nostra Carolea.</p>
-          <p>Manualità e tecnologia si incontrano nel rispetto della pianta.</p>
-          <p class="frase">La raccolta dura poco.<br>L'attesa è durata un anno.</p>
+          <h3>Il momento ottimale</h3>
+          <p>La raccolta avviene nella seconda metà di ottobre, individuando il grado di maturazione più favorevole all'espressione delle caratteristiche organolettiche e nutrizionali della nostra Carolea.</p>
+          <p>La raccolta coniuga manualità e tecnologia, nel rispetto dell'integrità del frutto e della pianta.</p>
         </div>
       </li>
 
@@ -43,11 +42,10 @@ include 'partials/header.php';
         <div>
           <span class="passo-numero" aria-hidden="true">02</span>
           <h2>La molitura</h2>
-          <h3>Il tempo è prezioso</h3>
-          <p>Dopo la raccolta, le olive vengono portate al frantoio.</p>
-          <p>La rapidità è fondamentale: cerchiamo di ridurre il più possibile il tempo che separa l'albero dalla molitura.</p>
-          <p>Le olive vengono frante con un frangitore a martelli.</p>
-          <p>È il passaggio in cui il frutto cambia forma, ma non deve perdere la propria identità.</p>
+          <h3>Il valore del tempo</h3>
+          <p>Dopo la raccolta, le olive vengono tempestivamente trasferite al frantoio.</p>
+          <p>Ridurre l'intervallo tra la raccolta e la molitura è fondamentale per preservare la qualità della materia prima e limitare i processi di degradazione.</p>
+          <p>La frangitura avviene mediante un frangitore a martelli, attraverso il quale si ottiene la pasta di olive destinata alle successive fasi di lavorazione.</p>
         </div>
       </li>
 
@@ -60,9 +58,8 @@ include 'partials/header.php';
           <span class="passo-numero" aria-hidden="true">03</span>
           <h2>L'estrazione</h2>
           <h3>A freddo</h3>
-          <p>L'olio viene estratto a freddo, a temperatura inferiore ai 27&nbsp;°C.</p>
-          <p>Una lavorazione attenta, pensata per preservare le caratteristiche dell'olio e il patrimonio aromatico delle olive.</p>
-          <p>È qui che dalla pasta di olive comincia a emergere ciò che diventerà L'Olio della Duchessa.</p>
+          <p>L'olio viene estratto a freddo, a una temperatura inferiore ai 27&nbsp;°C.</p>
+          <p>Il controllo della temperatura durante la lavorazione contribuisce a preservare il patrimonio aromatico e fenolico delle olive, valorizzando le caratteristiche distintive della cultivar Carolea.</p>
         </div>
       </li>
 
@@ -73,26 +70,23 @@ include 'partials/header.php';
         <div>
           <span class="passo-numero" aria-hidden="true">04</span>
           <h2>La decantazione</h2>
-          <h3>Lasciare che sia la natura a fare il suo lavoro</h3>
-          <p>Dopo l'estrazione, l'olio viene lasciato decantare naturalmente nei silos in acciaio.</p>
-          <p>Le particelle e i residui presenti nell'olio si depositano progressivamente.</p>
-          <p>Vi resta solo il tempo necessario prima dell'imbottigliamento: il silos è colmo, senza aria sopra l'olio, che così non si ossida.</p>
-          <p>È un passaggio discreto, quasi invisibile, ma fa parte del nostro modo di lavorare.</p>
+          <h3>Il rispetto dei tempi naturali</h3>
+          <p>Dopo l'estrazione, l'olio viene sottoposto a decantazione naturale all'interno di silos in acciaio inox, consentendo la progressiva sedimentazione delle particelle in sospensione.</p>
+          <p>La permanenza nei silos è limitata al tempo necessario prima dell'imbottigliamento, riducendo al minimo il contatto con l'ossigeno per contenere i fenomeni ossidativi.</p>
         </div>
       </li>
 
       <li class="passo" id="imbottigliamento" data-appare>
         <div class="passo-foto passo-bottiglia">
-          <?= foto('img/pagine/prodotto/bottiglia-olio-duchessa-500ml.webp', "La bottiglia de L'Olio della Duchessa", 586, 1600, 'Bottiglia') ?>
+          <?= foto('img/pagine/prodotto/bottiglia-olio-duchessa-500ml.webp', "La bottiglia di Olio della Duchessa", 586, 1600, 'Bottiglia') ?>
         </div>
         <div>
           <span class="passo-numero" aria-hidden="true">05</span>
           <h2>L'imbottigliamento</h2>
-          <h3>Il viaggio continua</h3>
-          <p>Solo alla fine l'olio viene imbottigliato.</p>
-          <p>È il momento in cui lascia il luogo da cui proviene per raggiungere una nuova casa. La tua.</p>
-          <p>Una bottiglia de L'Olio della Duchessa porta con sé il lavoro di un'annata, la sua terra e le olive da cui tutto è cominciato.</p>
-          <p class="frase">Dalla Calabria alla tua tavola.</p>
+          <h3>Preservare la qualità</h3>
+          <p>L'imbottigliamento rappresenta l'ultima fase di un processo produttivo attentamente seguito.</p>
+          <p>La scelta del vetro scuro contribuisce a proteggere l'olio dall'esposizione alla luce e a preservarne le caratteristiche durante la conservazione.</p>
+          <p>Ogni bottiglia racchiude il risultato di un'intera annata di lavoro.</p>
         </div>
       </li>
     </ol>
@@ -101,12 +95,12 @@ include 'partials/header.php';
       <div class="capitolo-griglia">
         <div class="capitolo-titolo">
           <p class="occhiello">L'annata</p>
-          <h2>Un ciclo che ricomincia</h2>
+          <h2>L'identità di ogni raccolto</h2>
         </div>
         <div class="capitolo-testo">
-          <p class="testo-grande">Ogni bottiglia nasce da un'annata. E ogni annata è diversa.</p>
-          <p>Non cerchiamo di cancellare le differenze della natura. Le accogliamo.</p>
-          <p>Perché sono proprio queste differenze a rendere autentico il nostro olio.</p>
+          <p class="testo-grande">Ogni annata è espressione di un equilibrio naturale irripetibile, determinato dall'andamento climatico e dalle condizioni di maturazione delle olive.</p>
+          <p>Le naturali variazioni del profilo organolettico e della composizione dell'olio raccontano l'identità di ciascun raccolto.</p>
+          <p>A rimanere costante è il rigore con cui seguiamo ogni fase della produzione.</p>
         </div>
       </div>
     </section>

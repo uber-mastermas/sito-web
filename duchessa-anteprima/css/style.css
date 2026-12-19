@@ -98,8 +98,8 @@ h1, h2, h3 {
   font-family: var(--font-titolo);
   font-style: italic;
   font-weight: 400;
-  font-size: clamp(1.55rem, 3.6vw, 2.35rem);
-  line-height: 1.3;
+  font-size: clamp(1.35rem, 2.8vw, 1.9rem);
+  line-height: 1.35;
   color: var(--oliva-scuro);
   margin: 1.4em 0 0;
 }
@@ -344,7 +344,7 @@ h1, h2, h3 {
 .briciole li + li::before { content: "/"; margin-right: 8px; color: var(--oro); }
 .briciole a { text-decoration: none; }
 .briciole a:hover { color: var(--oliva-scuro); }
-.testata h1 { font-size: clamp(2.6rem, 8vw, 5.4rem); line-height: 1.02; margin-bottom: .35em; }
+.testata h1 { font-size: clamp(2.2rem, 5.6vw, 3.9rem); line-height: 1.05; margin-bottom: .35em; }
 .testata .testo-grande { max-width: 620px; }
 
 .banner { height: clamp(320px, 66svh, 720px); }
@@ -353,7 +353,7 @@ h1, h2, h3 {
 .capitolo { padding-block: var(--respiro) 0; }
 .capitolo:last-child { padding-bottom: var(--respiro); }
 .capitolo-griglia { display: grid; gap: 26px; grid-template-columns: minmax(0, 1fr); }
-.capitolo h2 { font-size: clamp(2rem, 4.6vw, 3.1rem); }
+.capitolo h2 { font-size: clamp(1.7rem, 3.4vw, 2.45rem); }
 .capitolo-testo { max-width: 600px; }
 @media (min-width: 860px) {
   .capitolo-griglia { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(48px, 7vw, 120px); }
@@ -400,12 +400,12 @@ h1, h2, h3 {
 .passo-numero {
   display: block;
   font-family: var(--font-titolo);
-  font-size: clamp(3.4rem, 9vw, 6rem);
+  font-size: clamp(2.8rem, 6.5vw, 4.4rem);
   line-height: 1;
   color: var(--oro);
   margin-bottom: 10px;
 }
-.passo h2 { font-size: clamp(2rem, 4.4vw, 3rem); margin-bottom: .2em; }
+.passo h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); margin-bottom: .2em; }
 .passo h3 {
   font-family: var(--font-titolo); font-style: italic; font-weight: 400;
   font-size: 1.35rem; color: var(--oliva); margin-bottom: 1.1em;
@@ -426,7 +426,7 @@ h1, h2, h3 {
 .scheda-bottiglia { background: var(--sabbia); display: grid; place-items: center; padding: clamp(40px, 7vw, 80px) 20px; }
 .scheda-bottiglia .foto { width: auto; max-height: min(70svh, 620px); }
 @media (min-width: 860px) { .scheda { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(48px, 7vw, 110px); } }
-.scheda h1 { font-size: clamp(2.4rem, 6.4vw, 4.4rem); line-height: 1.04; }
+.scheda h1 { font-size: clamp(2.1rem, 4.6vw, 3.3rem); line-height: 1.06; }
 .scheda .sottotitolo { font-family: var(--font-titolo); font-style: italic; font-size: 1.5rem; color: var(--oliva); margin: 0 0 6px; }
 .scheda .luogo { justify-content: flex-start; color: var(--oliva); margin-bottom: 32px; }
 .scheda .luogo::before { display: none; }
@@ -528,8 +528,10 @@ h1, h2, h3 {
 }
 
 /* ---------- COMPARSA LENTA ---------- */
+.con-comparsa .appare,
 .con-comparsa [data-appare] { opacity: 0; transform: translateY(22px); transition: opacity 1.2s ease, transform 1.2s ease; }
-.con-comparsa [data-appare].visibile { opacity: 1; transform: none; }
+.con-comparsa [data-appare].visibile,
+.con-comparsa .appare.visibile { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
@@ -664,3 +666,41 @@ body.con-banner .torna-su { display: none; }
   .passo-foto.pari-mobile > .foto { aspect-ratio: 3 / 2; object-fit: cover; }
 }
 #estrazione .passo-foto > .foto:last-child { object-position: 72% 50%; }
+
+/* ---------- REVISIONE DICEMBRE 2026 ---------- */
+/* nome del marchio: quando arriva il carattere calligrafico dell'etichetta, va impostato qui */
+.marchio { font-family: var(--font-titolo); }
+.hero h1.marchio { white-space: nowrap; font-size: clamp(1.25rem, 4.6vw, 3rem); letter-spacing: .12em; }
+.nome-storico { font-family: var(--font-titolo); font-style: italic; font-weight: 500; font-size: 1.35em; color: var(--oliva-scuro); white-space: nowrap; }
+
+/* Oilgevity (home): avorio, centrato, senza foto */
+.oilgevity { padding-block: var(--respiro); text-align: center; }
+.oilgevity .contenitore { max-width: 720px; }
+.oilgevity h2 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 500; letter-spacing: .03em; margin-bottom: .15em; }
+.oilgevity .payoff { font-family: var(--font-titolo); font-style: italic; font-size: clamp(1.25rem, 2.4vw, 1.6rem); color: var(--oliva); margin: 0 0 30px; }
+.oilgevity .payoff::after { content: ""; display: block; width: 48px; height: 1px; background: var(--oro); margin: 30px auto 0; }
+.oilgevity p { max-width: 560px; margin-inline: auto; }
+.oilgevity .azioni { margin-top: 36px; }
+
+/* Prodotto: presentazione finale della bottiglia */
+.presentazione { padding-block: var(--respiro); }
+.presentazione-griglia { display: grid; gap: 40px; grid-template-columns: minmax(0, 1fr); align-items: center; }
+.presentazione-foto { display: grid; place-items: center; background: var(--sabbia); padding: clamp(40px, 7vw, 90px) 20px; }
+.presentazione-foto .foto { width: auto; max-height: min(78svh, 720px); }
+.presentazione-testo { text-align: center; }
+.presentazione-testo .marchio, .selezione .marchio { font-size: clamp(2rem, 4.4vw, 3rem); margin-bottom: .5em; }
+.presentazione-voci { list-style: none; margin: 0 auto; padding: 0; max-width: 340px; }
+.presentazione-voci li { padding: 10px 0; border-bottom: 1px solid var(--filetto); font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: var(--oliva); }
+.presentazione-voci li:first-child { border-top: 1px solid var(--filetto); }
+@media (min-width: 860px) { .presentazione-griglia { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(48px, 7vw, 110px); } }
+
+/* Contatti: la nostra selezione (sezione Acquista) */
+.selezione { display: grid; gap: 32px; grid-template-columns: minmax(0, 1fr); align-items: center; max-width: 760px; margin: 36px auto 0; }
+.selezione .foto { width: auto; max-height: 440px; margin-inline: auto; }
+.selezione .marchio { color: var(--avorio); }
+.selezione .sottotitolo { font-family: var(--font-titolo); font-style: italic; font-size: 1.35rem; color: var(--sabbia); }
+.acquista-blocco .presentazione-voci li { color: var(--sabbia); border-color: rgba(180, 154, 98, .45); }
+@media (min-width: 700px) { .selezione { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } }
+
+.site-footer .azienda-dati { margin-top: 18px; font-size: .85rem; color: var(--sabbia); line-height: 1.6; }
+.spazio-sopra { margin-top: 1.2em; }

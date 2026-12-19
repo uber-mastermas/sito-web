@@ -1,6 +1,6 @@
 <?php
 $titolo = 'Note legali';
-$descrizione = "Note legali de L'Olio della Duchessa: dati del titolare del sito, Azienda Agricola Tolone di Girifalco (CZ), diritti sui contenuti e collegamenti esterni.";
+$descrizione = "Note legali di Olio della Duchessa: dati del titolare del sito, Tolone Rocco, Girifalco (CZ), diritti sui contenuti e collegamenti esterni.";
 $pagina = 'note-legali.php';
 include 'partials/header.php';
 ?>
@@ -23,9 +23,9 @@ include 'partials/header.php';
         <p><?= e($SITO['ragione']) ?><br>
         Sede: <?= dato('sede') ?><br>
         P.IVA: <?= dato('piva') ?><br>
-        Registro delle Imprese / REA: <?= dato('rea') ?></p>
-        <p>Email: <a href="mailto:<?= e($SITO['email']) ?>"><?= e($SITO['email']) ?></a><br>
-        PEC: <?= dato('pec') ?>
+        <?php if ($SITO['rea'] !== ''): ?>Registro delle Imprese / REA: <?= e($SITO['rea']) ?><?php endif; ?></p>
+        <p>Email: <a href="mailto:<?= e($SITO['email']) ?>"><?= e($SITO['email']) ?></a>
+        <?php if ($SITO['pec'] !== ''): ?><br>PEC: <?= e($SITO['pec']) ?><?php endif; ?>
         <?php if ($SITO['telefono'] !== ''): ?><br>Telefono: <a href="tel:<?= e(preg_replace('/[^0-9+]/', '', $SITO['telefono'])) ?>"><?= e($SITO['telefono']) ?></a><?php endif; ?></p>
       </section>
 

@@ -90,7 +90,7 @@ $immagine  = $SITO['url'] . '/' . $SITO['immagine'];
   <div class="barra">
     <a class="logo" href="./" aria-label="<?= e($SITO['nome']) ?> — Home">
       <img src="img/logo/logo-duchessa.svg" width="263" height="351" alt="">
-      <span>L'Olio della<br>Duchessa</span>
+      <span>Olio della<br>Duchessa</span>
     </a>
 
     <nav id="menu-principale" class="nav" aria-label="Menu principale">

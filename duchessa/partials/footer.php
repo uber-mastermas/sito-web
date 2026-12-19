@@ -8,16 +8,16 @@
       <div class="footer-marchio">
         <a class="logo logo-chiaro" href="./">
           <img src="img/logo/logo-duchessa-chiaro.svg" width="263" height="351" alt="">
-          <span>L'Olio della<br>Duchessa</span>
+          <span>Olio della<br>Duchessa</span>
         </a>
         <p class="motto"><?= e($SITO['motto']) ?></p>
         <p><?= e($SITO['luogo']) ?></p>
+        <p class="azienda-dati"><?= e($SITO['ragione']) ?><br><?= e($SITO['sede']) ?><?php if ($SITO['piva'] !== ''): ?><br>P.IVA <?= e($SITO['piva']) ?><?php endif; ?></p>
       </div>
 
       <div class="footer-colonna">
         <h2>Contatti</h2>
         <ul>
-          <li><?= dato('indirizzo') ?></li>
           <li><?php if ($SITO['email'] !== ''): ?><a href="mailto:<?= e($SITO['email']) ?>"><?= e($SITO['email']) ?></a><?php else: ?>Email: <?= dato('email') ?><?php endif; ?></li>
           <?php if ($SITO['telefono'] !== ''): ?><li><a href="tel:<?= e(preg_replace('/[^0-9+]/', '', $SITO['telefono'])) ?>"><?= e($SITO['telefono']) ?></a></li><?php endif; ?>
         </ul>

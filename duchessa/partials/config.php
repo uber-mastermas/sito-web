@@ -7,7 +7,7 @@
    ========================================================== */
 
 $SITO = [
-  'nome'          => "L'Olio della Duchessa",
+  'nome'          => 'Olio della Duchessa',
   'url'           => 'https://oliodelladuchessa.com',   // dominio, senza barra finale (serve per WhatsApp e social)
   'immagine'      => 'img/logo/condivisione-olio-duchessa.jpg', // anteprima nei link condivisi, 1200×630
   'motto'         => 'Arte olearia per passione.',
@@ -16,17 +16,17 @@ $SITO = [
   // Contatti
   'email'         => 'info@oliodelladuchessa.com',
   'telefono'      => '',          // es. +39 000 000 0000
-  'indirizzo'     => 'Girifalco (CZ) · Calabria',
+  'indirizzo'     => 'Via Pio La Torre, 4 · 88024 Girifalco (CZ)',
 
   // Social: solo Instagram
   'instagram'     => 'https://www.instagram.com/olio_delladuchessa/',
 
   // Dati legali (footer, Privacy e Note legali)
-  'ragione'       => 'Azienda Agricola Tolone',
-  'piva'          => '',          // Partita IVA (obbligatoria)
-  'sede'          => '',          // sede legale completa: via, numero, CAP, Girifalco (CZ)
-  'rea'           => '',          // iscrizione al Registro delle Imprese / REA, es. CZ-000000
-  'pec'           => '',          // PEC dell'azienda
+  'ragione'       => 'Tolone Rocco',
+  'piva'          => '04091080798',
+  'sede'          => 'Via Pio La Torre, 4 – 88024 Girifalco (CZ) – Italia',
+  'rea'           => '',          // iscrizione al Registro delle Imprese / REA, es. CZ-000000 (vuoto = riga non mostrata)
+  'pec'           => '',          // PEC (vuoto = riga non mostrata)
 
   // Modulo contatti: dove arrivano i messaggi
   'email_modulo'  => 'info@oliodelladuchessa.com',
@@ -41,4 +41,4 @@ $SITO = [
 ];
 
 // Versione di CSS e JS: aumentarla a ogni modifica di style.css o layout.js
-$V = 16;
+$V = 17;
