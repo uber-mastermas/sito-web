@@ -98,7 +98,7 @@ include 'partials/header.php';
     <div class="contenitore">
       <p class="occhiello centrato" style="justify-content:center">Acquista</p>
       <div class="selezione">
-        <?= foto('img/pagine/prodotto/bottiglia-olio-duchessa-500ml.webp', 'Bottiglia di Olio della Duchessa, 500 ml', 586, 1600, 'Bottiglia 500 ml') ?>
+        <?= foto('img/pagine/prodotto/bottiglia-olio-duchessa-500ml.webp', 'Bottiglia di Olio della Duchessa, 500 ml', 581, 1600, 'Bottiglia 500 ml') ?>
         <div class="selezione-testo">
           <h2 class="marchio">Olio della Duchessa</h2>
           <p class="sottotitolo">La nostra selezione</p>

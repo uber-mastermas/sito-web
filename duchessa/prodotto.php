@@ -12,7 +12,7 @@ include 'partials/header.php';
     </ol>
     <div class="scheda">
       <div class="scheda-bottiglia">
-        <?= foto('img/pagine/prodotto/bottiglia-olio-duchessa-500ml.webp', "Bottiglia di Olio della Duchessa, 500 ml", 586, 1600, 'Bottiglia isolata, luce naturale', ['subito' => true]) ?>
+        <?= foto('img/pagine/prodotto/bottiglia-olio-duchessa-500ml.webp', "Bottiglia di Olio della Duchessa, 500 ml", 581, 1600, 'Bottiglia isolata, luce naturale', ['subito' => true]) ?>
       </div>
       <div>
         <p class="occhiello">Il Prodotto</p>
@@ -171,7 +171,7 @@ include 'partials/header.php';
   <section class="presentazione" id="bottiglia" data-appare>
     <div class="contenitore presentazione-griglia">
       <div class="presentazione-foto">
-        <?= foto('img/pagine/prodotto/bottiglia-olio-duchessa-500ml.webp', 'Bottiglia di Olio della Duchessa, 500 ml', 586, 1600, 'Bottiglia 500 ml, foto professionale') ?>
+        <?= foto('img/pagine/prodotto/bottiglia-olio-duchessa-500ml.webp', 'Bottiglia di Olio della Duchessa, 500 ml', 581, 1600, 'Bottiglia 500 ml, foto professionale') ?>
       </div>
       <div class="presentazione-testo">
         <h2 class="marchio">Olio della Duchessa</h2>
